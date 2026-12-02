@@ -1,176 +1,164 @@
-
-<div align="center">
-
 # 👋 Hi, I'm Jai Singh Thakur
 
-### Java Backend Developer | Tata Consultancy Services (TCS)
+### ☕ Java Backend Developer | Spring Boot | Microservices | REST APIs
 
-**4.4+ Years of Professional Experience**
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=F75C7E&center=true&vCenter=true&width=700&lines=Java+Backend+Developer;Spring+Boot+%7C+Microservices;Building+Scalable+Backend+Applications;Always+Learning+%26+Building" alt="Typing SVG" />
+</p>
 
-Java Backend Developer passionate about building reliable, scalable and efficient enterprise applications.
-
-📍 Indore, Madhya Pradesh, India
-
-</div>
+<p align="center">
+  <a href="https://github.com/Jaisingh231">
+    <img src="https://img.shields.io/badge/GitHub-Jaisingh231-181717?style=for-the-badge&logo=github" />
+  </a>
+  <a href="https://www.linkedin.com/in/jai-singh-thakur-549854194/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" />
+  </a>
+  <a href="mailto:jaisinghthakur2001@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+</p>
 
 ---
 
-## 👨‍💻 About Me
+## 🚀 About Me
 
-I am a Java Backend Developer with **4.4+ years of professional experience** in developing and maintaining enterprise-level applications.
+I'm a **Java Backend Developer at Tata Consultancy Services (TCS)** with 4+ years of professional experience in developing enterprise backend applications.
 
-Currently working as a **System Engineer at Tata Consultancy Services (TCS)**, with experience in Java development, Spring Boot applications, REST API development, application integration and database management.
+My primary expertise is in Java, Spring Boot, RESTful APIs, Microservices, and database-driven applications.
 
-I have worked across Healthcare Insurance and Telecom domains, contributing to backend development, legacy application modernization and enterprise application solutions.
+I have experience working on enterprise projects in the Insurance and Telecom domains, including modernizing legacy integration systems into Java-based backend services.
+
+- 💼 Currently working at **Tata Consultancy Services (TCS)**.
+- ☕ Experienced in **Java 8/17 and Spring Boot**.
+- 🔧 Interested in building scalable and maintainable backend applications.
+- 🔐 Familiar with REST APIs, Hibernate/JPA, JWT and OAuth 2.0.
+- ☁️ Exposure to Azure, AWS, Docker and CI/CD pipelines.
+- 📚 Continuously improving my knowledge of Microservices and modern backend technologies.
 
 ---
 
 ## 🛠️ Technical Skills
 
-**Programming Language**
+### 💻 Programming & Backend Development
 
-![Java](https://img.shields.io/badge/Java_8%2F17-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+<p>
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
+  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" />
+  <img src="https://img.shields.io/badge/Spring_Framework-6DB33F?style=for-the-badge&logo=spring&logoColor=white" />
+  <img src="https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=hibernate&logoColor=white" />
+  <img src="https://img.shields.io/badge/REST_API-02569B?style=for-the-badge" />
+</p>
 
-**Backend Technologies**
+### 🗄️ Database & Caching
 
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
-![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=hibernate&logoColor=white)
-![Microservices](https://img.shields.io/badge/Microservices-1572B6?style=for-the-badge)
+<p>
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
+  <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" />
+</p>
 
-**Database & Caching**
+### ☁️ Cloud & DevOps
 
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+<p>
+  <img src="https://img.shields.io/badge/Microsoft_Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" />
+  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
+  <img src="https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+</p>
 
-**Messaging**
+### 🧰 Tools & Testing
 
-![Kafka](https://img.shields.io/badge/Apache_Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white)
-
-**Frontend**
-
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
-
-**Cloud & DevOps**
-
-![Azure](https://img.shields.io/badge/Microsoft_Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white)
-![Azure AKS](https://img.shields.io/badge/Azure_AKS-0078D4?style=for-the-badge&logo=kubernetes&logoColor=white)
-
-**Version Control & Collaboration**
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Azure Repos](https://img.shields.io/badge/Azure_Repos-0078D4?style=for-the-badge&logo=azuredevops&logoColor=white)
+<p>
+  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" />
+  <img src="https://img.shields.io/badge/JUnit_5-25A162?style=for-the-badge&logo=junit5&logoColor=white" />
+  <img src="https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+</p>
 
 ---
 
 ## 💼 Professional Experience
 
-### Tata Consultancy Services (TCS)
+**Java Backend Developer | Tata Consultancy Services (TCS)**
 
-**Designation:** System Engineer  
-**Experience:** 4.4+ Years  
-**Duration:** July 2022 – Present
-
-#### 1. MetLife – Healthcare Insurance Domain
-
-**Project:** Legacy Integration Modernization
-
-- Migrated legacy integration services from IBM IIB to Java Spring Boot-based applications.
-- Developed REST APIs and backend services using Java and Spring Boot.
-- Implemented XML and JSON data transformation and API integrations.
-- Worked with Hibernate, Spring Data JPA and database integration.
-- Used Azure DevOps, Postman and cloud deployment tools.
-
-#### 2. Equifax (Verizon) – Telecom Domain
-
-**Project:** Enterprise Telecom Application
-
-- Developed and maintained backend functionalities using Java and Spring Boot.
-- Worked on REST API development and application integration.
-- Worked with MySQL, Redis and Kafka technologies.
-- Identified and resolved code quality and security issues using SonarQube and Fortify.
-- Used Jenkins and Azure DevOps for development and deployment workflows.
+- Developing and maintaining enterprise backend applications.
+- Building RESTful APIs using Java and Spring Boot.
+- Working with database integration using Hibernate/JPA and SQL.
+- Modernizing legacy integration applications into Java-based services.
+- Working with API security, authentication and authorization.
+- Participating in code reviews, unit testing and application quality improvements.
+- Collaborating with cross-functional teams throughout the development lifecycle.
 
 ---
 
-## 📚 Featured Repository
+## 🚀 Featured Projects
 
-### ☕ Java Backend Developer Guide
+### 🍽️ RestroScout – Restaurant Discovery & Table Booking
 
-A beginner-friendly technical documentation repository designed to help aspiring Java developers understand backend development concepts through simple explanations, practical examples and interview preparation.
+A restaurant discovery and table booking application designed to help users explore restaurants and manage table reservations.
 
-**Topics Covered:**
+**Technologies:** Java, Spring Boot, React
 
-- Core Java & OOP Concepts
-- Java Collections Framework
-- Exception Handling
-- Java 8 Features & Stream API
-- Spring Framework & Spring Boot
-- Hibernate & Spring Data JPA
-- REST API Development
-- SQL, MySQL & PostgreSQL
-- Microservices Architecture
-- Apache Kafka & Redis
-- Docker, Jenkins & CI/CD
-- Azure, AWS & Kubernetes (AKS)
-- Java Coding & Interview Questions
+🔗 [View Repository](https://github.com/Jaisingh231/RestroScout)
 
-**Goal:** Making Java Backend Development easier to understand for beginners through structured documentation and practical examples.
+### 📅 Service Booking System
+
+A backend application for managing service bookings with database-driven operations and REST API integration.
+
+**Technologies:** Java, Spring Boot, MySQL
+
+🔗 [View Repository](https://github.com/Jaisingh231/service-booking-system)
+
+### 🎬 Movie Ticket Booking Clone
+
+A frontend project demonstrating a movie ticket booking interface.
+
+**Technologies:** HTML, CSS
+
+🔗 [View Repository](https://github.com/Jaisingh231/movie-ticket-booking-clone)
+
+---
+
+## 📚 Currently Learning
+
+- Advanced Java and Java 17 features.
+- Microservices Architecture.
+- Apache Kafka and Redis.
+- Spring Security and JWT.
+- Generative AI and AI integration with Java.
+- System Design and Backend Architecture.
 
 ---
 
 ## 📊 GitHub Statistics
 
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Jaisingh231&show_icons=true&theme=tokyonight&hide_border=true" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jaisingh231&layout=compact&theme=tokyonight&hide_border=true" />
+</p>
 
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=Jaisingh231&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" height="165"/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jaisingh231&layout=compact&theme=tokyonight&hide_border=true" height="165"/>
-
-<img src="https://streak-stats.demolab.com?user=Jaisingh231&theme=tokyonight&hide_border=true" height="165"/>
-
-</div>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Jaisingh231&theme=tokyonight&hide_border=true" />
+</p>
 
 ---
 
+## 🤝 Let's Connect
 
-## 🌱 What I'm Exploring
+I'm always interested in connecting with developers, discussing backend technologies, sharing knowledge and exploring opportunities to build impactful software solutions.
 
-- Spring AI
-- Retrieval-Augmented Generation (RAG)
-- LangChain4j
-- AI Agents
+<p align="center">
+  <a href="https://www.linkedin.com/in/jai-singh-thakur-549854194/">
+    <img src="https://img.shields.io/badge/LinkedIn-Let's_Connect-blue?style=for-the-badge&logo=linkedin" />
+  </a>
+  <a href="mailto:jaisinghthakur2001@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Say_Hello-red?style=for-the-badge&logo=gmail" />
+  </a>
+</p>
 
-Exploring AI-powered application development and integrating Generative AI capabilities with Java and Spring Boot.
-
----
-
-<div align="center">
-
-
-## 🤝 Connect With Me
-
-<div align="center">
-
-[![GitHub](https://img.shields.io/badge/GitHub-Jai_Singh_Thakur-181717?style=for-the-badge&logo=github)](https://github.com/Jaisingh231)
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect_with_Me-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/jai-singh-thakur-549854194/)
-
-[![Gmail](https://img.shields.io/badge/Gmail-Email_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jaisinghthakur2001@gmail.com)
-
-</div>
-
----
-
-<div align="center">
-
-**Thanks for visiting my profile!**
-
-**"Building scalable solutions, exploring new technologies, and growing through code. 🚀"
-
-</div>
+<p align="center">
+  ⭐ <b>Thanks for visiting my profile!</b>
+  <br/>
+  <i>Code. Learn. Build. Repeat.</i>
+</p>
