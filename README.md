@@ -1,68 +1,101 @@
-Hi, I'm Jai Singh Thakur 👋
 
-Java Backend Developer | Tata Consultancy Services (TCS)
+<div align="center">
 
-I'm a Java Backend Developer with 4.4 years of professional experience in designing, developing, and maintaining backend applications.
+# 👋 Hi, I'm Jai Singh Thakur
 
-Currently working at Tata Consultancy Services (TCS), focusing on Java-based backend development, REST API development, application integration, and enterprise solutions.
+### Java Backend Developer | Tata Consultancy Services (TCS)
 
-💼 Professional Experience
+**4.3+ Years of Experience | Java | Spring Boot | REST APIs**
 
-Working as a System Engineer at Tata Consultancy Services.
+Building scalable, reliable and efficient backend applications.
 
-Developing backend applications using Java and Spring Boot.
+[![GitHub](https://img.shields.io/badge/GitHub-Profile-black?style=for-the-badge&logo=github)](https://github.com/Jaisingh231)
 
-Building and integrating RESTful APIs.
+</div>
 
-Working with Hibernate, Spring Data JPA, and relational databases.
+---
 
-Experience with JSON, XML, SOAP, and API integrations.
+## 👨‍💻 About Me
 
-Familiar with application security, code quality, and CI/CD practices.
+- 💼 Working as a **System Engineer at Tata Consultancy Services (TCS)**.
+- 🚀 4.3+ years of experience in Java Backend Development.
+- ☕ Experienced in Java 8/17, Spring Boot, Hibernate and REST APIs.
+- 🗄️ Working with MySQL, PostgreSQL and database integration.
+- 🔧 Familiar with Kafka, Redis, Jenkins, Azure and AWS.
+- 🎯 Interested in building scalable backend systems and learning new technologies.
 
-🛠️ Technical Skills
+## 🛠️ Tech Stack
 
-Languages: Java, SQL
+**Languages**
 
-Backend: Java 8, Java 17, Spring Core, Spring MVC, Spring Boot, Spring Data JPA, Hibernate
+![Java](https://img.shields.io/badge/Java_8%2F17-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
-Architecture & APIs: Microservices, REST APIs, JSON, XML, SOAP
+**Backend Development**
 
-Databases: MySQL, PostgreSQL
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+![Spring](https://img.shields.io/badge/Spring_MVC-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
+![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=hibernate&logoColor=white)
+![REST API](https://img.shields.io/badge/REST_APIs-02569B?style=for-the-badge)
 
-Messaging & Caching: Apache Kafka, Redis
+**Database & Messaging**
 
-Cloud & DevOps: Azure, AWS, Jenkins, Maven, Git
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Kafka](https://img.shields.io/badge/Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
 
-Tools: Eclipse, IntelliJ IDEA, Postman, GitHub, SonarQube
+**Cloud & DevOps**
 
-🚀 Featured Projects
+![Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
+![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
-RestroScout: Restaurant discovery and table booking platform built using Java Spring Boot and React.
+---
 
-Service Booking System: Backend application developed using Spring Boot and MySQL, implementing REST APIs and CRUD operations.
+## 🚀 Featured Projects
 
-Movie Ticket Booking Clone: Frontend application developed using HTML and CSS.
+### 1. RestroScout
+Restaurant discovery and table booking application.
 
-📚 Currently Learning
+### 2. Service Booking System
+Spring Boot backend application with REST APIs and MySQL integration.
 
-Advanced Java and Java 8 Stream API
+### 3. Java Coding Practice
+Core Java, Java 8 Streams, coding challenges and SQL interview questions.
 
-Spring Boot and Microservices
+---
 
-Kafka and Redis
+## 📚 Currently Learning
 
-Spring Security and JWT
+- Microservices Architecture
+- Spring Security & JWT
+- Apache Kafka
+- Redis
+- Java 8 Stream API
+- Docker & Kubernetes
 
-System Design and Backend Architecture
+---
 
-🎯 Career Interests
+## 📊 GitHub Statistics
 
-Java Backend Development | Spring Boot | Microservices | REST API Development
+<div align="center">
 
-🤝 Let's Connect
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Jaisingh231&show_icons=true&theme=tokyonight)
 
-GitHub: Jaisingh231
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Jaisingh231&layout=compact&theme=tokyonight)
 
-LinkedIn: Connect with me
+</div>
 
+---
+
+## 🤝 Connect With Me
+
+<div align="center">
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)](https://github.com/Jaisingh231)
+
+**Thanks for visiting my profile!**
+
+</div>
