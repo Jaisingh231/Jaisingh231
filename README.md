@@ -125,15 +125,32 @@ A beginner-friendly technical documentation repository designed to help aspiring
 
 ## 📊 GitHub Statistics
 
+
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Jaisingh231&show_icons=true&theme=tokyonight&hide_border=true)
+<img src="https://github-readme-stats.vercel.app/api?username=Jaisingh231&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" height="165"/>
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Jaisingh231&layout=compact&theme=tokyonight&hide_border=true)
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jaisingh231&layout=compact&theme=tokyonight&hide_border=true" height="165"/>
+
+<img src="https://streak-stats.demolab.com?user=Jaisingh231&theme=tokyonight&hide_border=true" height="165"/>
 
 </div>
 
 ---
+
+
+## 🌱 What I'm Exploring
+
+- Spring AI
+- Retrieval-Augmented Generation (RAG)
+- LangChain4j
+- AI Agents
+
+Exploring AI-powered application development and integrating Generative AI capabilities with Java and Spring Boot.
+
+---
+
+<div align="center">
 
 
 ## 🤝 Connect With Me
@@ -144,6 +161,8 @@ A beginner-friendly technical documentation repository designed to help aspiring
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect_with_Me-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/jai-singh-thakur-549854194/)
 
+[![Gmail](https://img.shields.io/badge/Gmail-Email_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jaisinghthakur2001@gmail.com)
+
 </div>
 
 ---
@@ -152,6 +171,6 @@ A beginner-friendly technical documentation repository designed to help aspiring
 
 **Thanks for visiting my profile!**
 
-⭐ Feel free to explore my repositories and connect with me.
+**"Building scalable solutions, exploring new technologies, and growing through code. 🚀"
 
 </div>
