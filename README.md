@@ -90,44 +90,65 @@ I have experience working on enterprise projects in the Insurance and Telecom do
 - Participating in code reviews, unit testing and application quality improvements.
 - Collaborating with cross-functional teams throughout the development lifecycle.
 
----
+#### 1. MetLife – Healthcare Insurance Domain
 
-## 🚀 Featured Projects
+**Project:** Legacy Integration Modernization
 
-### 🍽️ RestroScout – Restaurant Discovery & Table Booking
+- Migrated legacy integration services from IBM IIB to Java Spring Boot-based applications.
+- Developed REST APIs and backend services using Java and Spring Boot.
+- Implemented XML and JSON data transformation and API integrations.
+- Worked with Hibernate, Spring Data JPA and database integration.
+- Used Azure DevOps, Postman and cloud deployment tools.
 
-A restaurant discovery and table booking application designed to help users explore restaurants and manage table reservations.
+#### 2. Equifax (Verizon) – Telecom Domain
 
-**Technologies:** Java, Spring Boot, React
+**Project:** Enterprise Telecom Application
 
-🔗 [View Repository](https://github.com/Jaisingh231/RestroScout)
-
-### 📅 Service Booking System
-
-A backend application for managing service bookings with database-driven operations and REST API integration.
-
-**Technologies:** Java, Spring Boot, MySQL
-
-🔗 [View Repository](https://github.com/Jaisingh231/service-booking-system)
-
-### 🎬 Movie Ticket Booking Clone
-
-A frontend project demonstrating a movie ticket booking interface.
-
-**Technologies:** HTML, CSS
-
-🔗 [View Repository](https://github.com/Jaisingh231/movie-ticket-booking-clone)
+- Developed and maintained backend functionalities using Java and Spring Boot.
+- Worked on REST API development and application integration.
+- Worked with MySQL, Redis and Kafka technologies.
+- Identified and resolved code quality and security issues using SonarQube and Fortify.
+- Used Jenkins and Azure DevOps for development and deployment workflows.
 
 ---
 
-## 📚 Currently Learning
+## 🚀 Featured Project
 
-- Advanced Java and Java 17 features.
-- Microservices Architecture.
-- Apache Kafka and Redis.
-- Spring Security and JWT.
-- Generative AI and AI integration with Java.
-- System Design and Backend Architecture.
+### ☕ Java Backend Developer Guide
+
+A beginner-friendly technical documentation repository designed to help aspiring Java developers understand backend development concepts through simple explanations, practical examples and interview preparation.
+
+**Topics Covered:**
+
+- Core Java & OOP Concepts
+- Java Collections Framework
+- Exception Handling
+- Java 8 Features & Stream API
+- Spring Framework & Spring Boot
+- Hibernate & Spring Data JPA
+- REST API Development
+- SQL, MySQL & PostgreSQL
+- Microservices Architecture
+- Apache Kafka & Redis
+- Docker, Jenkins & CI/CD
+- Azure, AWS & Kubernetes (AKS)
+- Java Coding & Interview Questions
+
+**Goal:** Making Java Backend Development easier to understand for beginners through structured documentation and practical examples.
+
+
+
+---
+
+## 🌱 What I'm Exploring
+
+- Spring AI
+- Retrieval-Augmented Generation (RAG)
+- LangChain4j
+- AI Agents
+
+Exploring AI-powered application development and integrating Generative AI capabilities with Java and Spring Boot.
+-
 
 ---
 
